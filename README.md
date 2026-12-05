@@ -1,6 +1,6 @@
 # BBQBookkeeper
 
-> A intentionally load-heavy BBQ inventory API demonstrating **BOTH application-level AND database-level** performance issues for DBMarlin monitoring on Kubernetes.
+> An intentionally load-heavy BBQ inventory API demonstrating **BOTH application-level AND database-level** performance issues for DBMarlin monitoring on Kubernetes.
 
 ---
 
